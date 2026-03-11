@@ -1,0 +1,8 @@
+export { default as Hero } from './Hero'
+export { default as Intro } from './Intro'
+export { default as Memories } from './Memories'
+export { default as Gallery } from './Gallery'
+export { default as Reasons } from './Reasons'
+export { default as LoveLetter } from './LoveLetter'
+export { default as Proposal } from './Proposal'
+export { default as Footer } from './Footer'
